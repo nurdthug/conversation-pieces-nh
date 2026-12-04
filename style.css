@@ -67,9 +67,12 @@ figcaption { margin-top: 10px; color: var(--muted); font: 500 .75rem/1.5 var(--s
 .story-copy > p:not(.eyebrow, .signature) { color: #50483c; margin: 1rem 0 0; }
 .story-copy h2 { margin-bottom: 23px; }
 .signature { font-style: italic; color: var(--rust); font-size: 2rem; line-height: 1.1; margin: 22px 0 0; }
-.visit { grid-template-columns: .78fr 1.22fr; }
+.visit { grid-template-columns: .78fr 1.22fr; row-gap: clamp(24px, 3.4vw, 48px); }
 .visit-photos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(14px, 2vw, 30px); }
 .visit-photos figure:last-child .photo-link { border-top-right-radius: min(5vw, 60px); }
+.visit-dusk { grid-column: 1 / -1; }
+.visit-dusk .photo-link { aspect-ratio: 2.35; }
+.visit-dusk img { object-position: center 44%; }
 .visit-copy address { font-size: clamp(1.65rem, 2.3vw, 2.25rem); font-style: normal; letter-spacing: -.04em; line-height: 1.25; margin: 25px 0; }
 .contact-list { margin-top: 25px; max-width: 440px; border-top: 1px solid var(--line); }
 .contact-list > div { padding-top: 12px; display: flex; flex-wrap: wrap; column-gap: 16px; align-items: baseline; justify-content: space-between; }
@@ -136,6 +139,7 @@ body:has(dialog[open]) { overflow: hidden; }
   .story-copy { grid-row: 1; }
   .portrait-frame { aspect-ratio: 1.2; border-top-left-radius: 63px; }
   .visit { gap: 29px; }
+  .visit-dusk .photo-link { aspect-ratio: 4 / 3; }
   .makers-inner { display: block; }
   .social { margin-top: 19px; gap: 23px; }
   .footer { gap: 10px; }
